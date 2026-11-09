@@ -76,10 +76,14 @@ Hi, I'm Vikas Prajapati, a passionate MERN Stack Developer focused on building m
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌤️ WeatherLens</h4>
-      <p>Search any city and get current temperature and conditions through a clean, fast interface, with error handling and secure env-based API config.</p>
-      <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/OpenWeather_API-EB6E4B?style=flat-square" /></p>
-      <a href="https://weatherlens-app.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/weather-app">💻 Code</a>
+      <h4>🖌️ Artisthood</h4>
+      <p>ArtistHood is a modern artist booking platform that connects clients with talented artists for events, performances, and creative collaborations.</p>
+<p>
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+    <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  </p>      <a href="https://artist-hood.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/ArtistHood">💻 Code</a>
     </td>
     <td width="50%" valign="top">
       <h4>🎨 ColorzPro</h4>
@@ -90,10 +94,10 @@ Hi, I'm Vikas Prajapati, a passionate MERN Stack Developer focused on building m
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎵 Music Player</h4>
-      <p>Album-style music player UI with a clean, minimal layout.</p>
-      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /></p>
-      <a href="https://github.com/vikasprajapati3/music-player">💻 Code</a>
+      <h4>🌤️ WeatherLens</h4>
+      <p>Search any city and get current temperature and conditions through a clean, fast interface, with error handling and secure env-based API config.</p>
+      <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/OpenWeather_API-EB6E4B?style=flat-square" /></p>
+      <a href="https://weatherlens-app.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/weather-app">💻 Code</a>
     </td>
     <td width="50%" valign="top">
       <h4>💼 Developer Portfolio</h4>
@@ -101,6 +105,15 @@ Hi, I'm Vikas Prajapati, a passionate MERN Stack Developer focused on building m
       <p><img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
       <a href="https://portfolio-vikasprajapati.vercel.app/">🔗 Live</a>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎵 Music Player</h4>
+      <p>Album-style music player UI with a clean, minimal layout.</p>
+      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /></p>
+      <a href="https://github.com/vikasprajapati3/music-player">💻 Code</a>
+    </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
