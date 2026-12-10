@@ -3,7 +3,7 @@
 # Hi, I'm Vikas Prajapati 👋
 ### MERN Stack Developer
 
-<a href="https://portfolio-vikasprajapati.vercel.app/">
+<a href="https://vikasprajapati.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Building+full-stack+web+apps+end+to+end;Clean+code.+Responsive+UI.+Real+products." alt="Typing animation" />
 </a>
 
