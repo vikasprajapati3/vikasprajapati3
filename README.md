@@ -1,182 +1,423 @@
-<div align="center">
 
-# Hi, I'm Vikas Prajapati 👋
-### MERN Stack Developer
+<p align="center">
+  <br>
+  <samp>
+    Hello there! I'm <b>Vikas Prajapati</b>.<br>
+    MERN Stack Developer &bull; Full Stack Web Developer<br>
+    Building Modern Web Experiences
+  </samp>
+  <br><br>
+  <img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/hollor_knight3.gif" width="200" alt="Hollow Knight GIF">
+</p>
 
-<a href="https://vikasprajapati.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=React.js+%7C+Node.js+%7C+Express.js+%7C+MongoDB;Building+full-stack+web+apps+end+to+end;Clean+code.+Responsive+UI.+Real+products." alt="Typing animation" />
-</a>
+<details align="center">
+<summary><b><samp>🔥 Enter Developer Mode</samp></b></summary>
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-2563EB?style=for-the-badge)](https://vikasprajapati.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikas-prajapati-0a1032330)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikasrjc7@gmail.com)
+<samp>
 
-**[About](#-about-me) · [Projects](#-featured-projects) · [Tech Stack](#️-tech-stack) · [Stats](#-github-stats) · [Contact](#-lets-work-together)**
+<b>D E V E L O P E R &nbsp; M O D E &nbsp; A C T I V A T E D</b>
 
-</div>
+<img src="https://raw.githubusercontent.com/TanZng/TanZng/master/assets/bonefire.gif" width="200" alt="Bonfire GIF">
 
----
-
-## 👨‍💻 About Me
-
-Hi, I'm Vikas Prajapati, a passionate MERN Stack Developer focused on building modern, scalable, and user-friendly web applications. I specialize in developing full-stack solutions using MongoDB, Express.js, React.js, and Node.js, transforming ideas into practical digital experiences.
-
-| | |
-|---|---|
-|  **Building** | Full-stack MERN apps, such as [DishPix](https://dishpix.vercel.app/) (JWT auth, REST API, MongoDB Atlas) |
-|  **Learning** | Advanced React patterns, REST API design, authentication and deployment |
-|  **Goal** | Master the full lifecycle: UI, API, database, deployment |
-|  **Open to** | Internships · Freelance projects · MERN developer roles |
-
----
-
-##  Featured Projects
-
-<div align="center">
-
-<a href="https://dishpix.vercel.app/">
-  <img src="https://opengraph.githubassets.com/1/vikasprajapati3/DishPix" alt="DishPix preview" width="75%" />
-</a>
-
-### 🍽️ DishPix · Full-Stack MERN Food-Sharing App
-
-*Share your food experiences. Discover dishes. Connect through food.*
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-2563EB?style=for-the-badge)](https://dishpix.vercel.app/)
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikasprajapati3/DishPix)
-
-</div>
-
-<details open>
-<summary><b> What it does</b></summary>
 <br>
 
-- 🔐 **Secure auth:** register and log in with JWT-protected routes
-- 📸 **Create food posts:** restaurant, dish, photo, rating, caption and location
-- 🌎 **Explore feed:** community posts in reverse-chronological order
-- ❤️ **Engage:** like posts and join the conversation in comments
-- 👤 **Profiles:** edit username, bio and profile image
-- 📱 **Responsive:** built to work across screen sizes
+Building full-stack applications, exploring new technologies, and turning ideas into functional digital products.
+
+<br><br>
+
+<a href="https://vikasprajapati.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+&nbsp;
+<a href="https://linkedin.com/in/vikas-prajapati-0a1032330" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="mailto:vikasrjc7@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+</samp>
 
 </details>
 
+<hr>
+
+## 👤 About Me
+
+I'm **Vikas Prajapati**, a MERN Stack Developer passionate about building modern, responsive, and user-friendly web applications.
+
+I enjoy working across frontend and backend development, creating interactive user interfaces, developing REST APIs, and integrating databases to build complete web applications.
+
+I believe in learning by building real-world projects, writing clean and maintainable code, and continuously improving my development skills.
+
+My goal is to grow as a Full Stack Developer and build meaningful digital products that solve practical problems.
+
+<details>
+<summary><b>🧭 Current Goals</b></summary>
+
 <br>
+
+- ⚛️ Improve my React.js and Next.js development skills.
+- 🏗️ Build practical full-stack applications.
+- 🔧 Strengthen backend development and API design.
+- 🗄️ Improve my PostgreSQL and database management skills.
+- 📘 Explore TypeScript and better software development practices.
+- 🚀 Build projects that demonstrate real-world development skills.
+
+</details>
+
+<details>
+<summary><b>📊 Developer Dashboard</b></summary>
+
+<br>
+
+**🔭 Working on:** Full-stack applications and modern web development projects.
+
+**👯 Looking to collaborate on:** MERN Stack, React.js, and Full Stack Development projects.
+
+**🤝 Interested in:** Real-world development, backend engineering, and database-driven applications.
+
+**🌱 Currently exploring:** TypeScript, PostgreSQL, Next.js, and backend development.
+
+**💬 Ask me about:** React.js, JavaScript, Node.js, Express.js, MongoDB, and REST APIs.
+
+**⚡ Fun fact:** I enjoy turning ideas into working applications and improving them one feature at a time.
+
+<br>
+
+| 🏅 Area | Details |
+|---|---|
+| 💻 Primary Stack | MERN Stack |
+| 🌐 Development | Full Stack Web Development |
+| 🚀 Projects | DishPix, ArtistHood, ColorzPro |
+| 🗄️ Databases | MongoDB, MySQL, PostgreSQL |
+| 🔧 Current Focus | React, Backend Development & TypeScript |
+| 🎯 Goal | Build useful, scalable web applications |
+
+</details>
+
+<hr>
+
+## 🌐 Socials
+
+<p align="center">
+  <a href="https://vikasprajapati.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/vikas-prajapati-0a1032330" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="mailto:vikasrjc7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  &nbsp;
+  <a href="https://github.com/vikasprajapati3">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
+
+<hr>
+
+## 🚀 Featured Projects
+
+### 🍽️ DishPix — Full-Stack Food Sharing Platform
+
+<p align="center">
+  <a href="https://dishpix.vercel.app/" target="_blank">
+    <img src="https://opengraph.githubassets.com/1/vikasprajapati3/DishPix" width="85%" alt="DishPix Project Preview">
+  </a>
+</p>
+
+<p align="center">
+  <b>Share food experiences. Discover dishes. Connect with food lovers.</b>
+</p>
+
+A community-driven food-sharing application where users can publish food experiences, discover dishes, and interact with other food enthusiasts.
+
+**Key Features**
+- 🔐 JWT-based authentication and protected routes.
+- 📸 Create food posts with images, restaurant details, ratings, and locations.
+- 🌎 Explore a community feed of food posts.
+- ❤️ Like posts and interact through comments.
+- 👤 User profiles with editable information and profile images.
+- 📱 Responsive user interface.
+
+**Tech Stack**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,tailwind&theme=dark" alt="DishPix Tech Stack">
+</p>
+
+<p>
+  <a href="https://dishpix.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+  </a>
+  <a href="https://github.com/vikasprajapati3/DishPix">
+    <img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+  </a>
+</p>
+
+---
 
 ### 🧩 More Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🖌️ Artisthood</h4>
-      <p>ArtistHood is a modern artist booking platform that connects clients with talented artists for events, performances, and creative collaborations.</p>
-<p>
-    <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  </p>      <a href="https://artist-hood.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/ArtistHood">💻 Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🎨 ColorzPro</h4>
-      <p>Color palette generator with color locking, shades and tints, one-click HEX copy, a spacebar shortcut and CSS variable export.</p>
-      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /></p>
-      <a href="https://colorz-pro.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/ColorzPro">💻 Code</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌤️ WeatherLens</h4>
-      <p>Search any city and get current temperature and conditions through a clean, fast interface, with error handling and secure env-based API config.</p>
-      <p><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/OpenWeather_API-EB6E4B?style=flat-square" /></p>
-      <a href="https://weatherlens-app.vercel.app/">🔗 Live</a> · <a href="https://github.com/vikasprajapati3/weather-app">💻 Code</a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>💼 Developer Portfolio</h4>
-      <p>My personal portfolio: projects, skills and contact in one fast, responsive site.</p>
-      <p><img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" /></p>
-      <a href="https://portfolio-vikasprajapati.vercel.app/">🔗 Live</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🎵 Music Player</h4>
-      <p>Album-style music player UI with a clean, minimal layout.</p>
-      <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /></p>
-      <a href="https://github.com/vikasprajapati3/music-player">💻 Code</a>
-    </td>
-    <td width="50%"></td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 ArtistHood
+
+A modern artist booking platform connecting clients with artists for events, performances, and creative collaborations.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" alt="MERN Stack">
+
+<br><br>
+
+<a href="https://artist-hood.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/vikasprajapati3/ArtistHood">💻 Source Code</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌈 ColorzPro
+
+An interactive color palette generator with color locking, shades, tints, HEX copying, keyboard shortcuts, and CSS variable export.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=js,tailwind,vite&theme=dark" alt="ColorzPro Stack">
+
+<br><br>
+
+<a href="https://colorz-pro.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/vikasprajapati3/ColorzPro">💻 Source Code</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🌤️ WeatherLens
+
+A weather application that lets users search for cities and view current temperature and weather conditions through API integration.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=react,js,vite&theme=dark" alt="WeatherLens Stack">
+
+<br><br>
+
+<a href="https://weatherlens-app.vercel.app/">🔗 Live Demo</a> · <a href="https://github.com/vikasprajapati3/weather-app">💻 Source Code</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏦 Banking Management System
+
+A beginner-friendly CLI banking application featuring account creation, deposits, withdrawals, money transfers, transaction history, JSON persistence, and automated tests.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs&theme=dark" alt="Banking System Stack">
+
+<br><br>
+
+<a href="https://github.com/vikasprajapati3/banking-system">💻 Source Code</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💼 Developer Portfolio
+
+My personal portfolio showcasing my development projects, technical skills, and journey as a Full Stack Developer.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,vercel&theme=dark" alt="Portfolio Stack">
+
+<br><br>
+
+<a href="https://vikasprajapati.vercel.app/">🔗 Visit Website</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🎵 Music Player
+
+An album-inspired music player interface featuring a clean and minimal design built with core frontend technologies.
+
+**Tech Stack**
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Music Player Stack">
+
+<br><br>
+
+<a href="https://github.com/vikasprajapati3/music-player">💻 Source Code</a>
+
+</td>
+</tr>
 </table>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/vikasprajapati3?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories">
+  </a>
+</p>
 
-[![All Repositories](https://img.shields.io/badge/Browse_all_repositories_→-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikasprajapati3?tab=repositories)
+<hr>
 
-</div>
+## 💻 Tech Stack
 
----
+**Languages**
 
-## 🛠️ Tech Stack
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+</p>
 
-<div align="center">
+**Frontend Development**
 
-**MERN Core**
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+</p>
 
-<img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" alt="MERN stack" />
+**Backend Development**
 
-**Frontend**
+<p align="center">
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js">
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" alt="REST APIs">
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,tailwind,bootstrap,angular,vite&theme=dark" alt="Frontend" />
+**Databases**
 
-**Backend, Databases & Languages**
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="PL SQL">
+</p>
 
-<img src="https://skillicons.dev/icons?i=php,py,c,cpp,mysql&theme=dark" alt="Backend and languages" />
+**Tools & Platforms**
 
-**Tools & Deployment**
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render">
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas">
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel&theme=dark" alt="Tools" />
+<hr>
 
-<sub>Also: PL/SQL · Canva · Render · MongoDB Atlas · REST APIs · JWT</sub>
+## 📚 Currently Exploring
 
-</div>
+- ⚛️ Advanced React.js and Next.js development.
+- 🔧 TypeScript and backend development.
+- 🗄️ PostgreSQL and relational database management.
+- 🏗️ Backend architecture and API development.
+- 💡 Writing clean, reusable, and maintainable code.
+- 🚀 Building better real-world applications.
 
----
+<hr>
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vikasprajapati3&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Vikas Prajapati GitHub Stats">
+</p>
 
-<img height="180" src="https://github-readme-stats-vercel-sigma-five.vercel.app/api?username=vikasprajapati3&theme=radical&show_icons=true&hide_border=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats-vercel-sigma-five.vercel.app/api/top-langs/?username=vikasprajapati3&layout=compact&theme=radical&hide_border=true" alt="Top languages" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=vikasprajapati3&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+</p>
 
-<img src="https://streak-stats.demolab.com/?user=vikasprajapati3&theme=radical&hide_border=true" alt="GitHub streak" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikasprajapati3&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages">
+</p>
 
-</div>
+<hr>
 
----
+## 🏆 GitHub Trophies
 
-## 🤝 Let's Work Together
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vikasprajapati3&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="GitHub Trophies">
+</p>
 
-I'm open to **internships, freelance projects and  MERN developer roles**. If you have an idea or an opening, I'd love to hear about it.
+<hr>
 
-<div align="center">
+## 📈 Contribution Graph
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-2563EB?style=for-the-badge)](https://portfolio-vikasprajapati.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikas-prajapati-0a1032330)
-[![Email](https://img.shields.io/badge/vikasrjc7@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikasrjc7@gmail.com)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vikasprajapati3&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph">
+</p>
 
-```
-[ SYSTEM STATUS: ALWAYS BUILDING · NEVER STOPPING · FOREVER LEARNING ]
-```
+<hr>
 
+## ✍️ Random Dev Quote
 
-</div>
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Developer Quote">
+</p>
+
+<hr>
+
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vikasprajapati3&style=for-the-badge&color=blueviolet" alt="Profile Views">
+</p>
+
+<hr>
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, collaborating on interesting projects, and exploring opportunities in web development and software engineering.
+
+Have an idea, project, or opportunity? Let's connect!
+
+<p align="center">
+  <a href="https://vikasprajapati.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://linkedin.com/in/vikas-prajapati-0a1032330">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:vikasrjc7@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
+
+<p align="center">
+  <br>
+  <samp>
+    <b>ALWAYS BUILDING</b> &nbsp;·&nbsp;
+    <b>NEVER STOPPING</b> &nbsp;·&nbsp;
+    <b>FOREVER LEARNING</b>
+  </samp>
+  <br><br>
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
+
+<!-- Proudly crafted by Vikas Prajapati -->
