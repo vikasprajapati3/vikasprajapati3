@@ -60,12 +60,12 @@ My goal is to grow as a Full Stack Developer and build meaningful digital produc
 
 <br>
 
-- ⚛️ Improve my React.js and Next.js development skills.
-- 🏗️ Build practical full-stack applications.
-- 🔧 Strengthen backend development and API design.
-- 🗄️ Improve my PostgreSQL and database management skills.
-- 📘 Explore TypeScript and better software development practices.
-- 🚀 Build projects that demonstrate real-world development skills.
+- ⚛️ Improve my expertise in **React.js, Next.js, and modern frontend development**.
+- 🏗️ Build **scalable, responsive, and practical full-stack applications**.
+- 🔧 Strengthen backend development, **RESTful API design, authentication, and server-side architecture**.
+- 🗄️ Enhance my **PostgreSQL, database design, query optimization, and management** skills.
+- 🚀 Develop real-world projects that demonstrate **problem-solving, technical expertise, and end-to-end development skills**.
+- 💡 Continuously explore modern technologies and improve my skills as a **Full-Stack Developer**.
 
 </details>
 
